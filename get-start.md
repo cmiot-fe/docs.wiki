@@ -32,7 +32,7 @@ gitlab地址为：<http://gitlab.onenet.com>，需要先配置host:172.19.3.20 g
 
 [前端研发规范](https://iotofcmcc.github.io/docs/standards/#/standards/)
 
-[php研发文档](http://gitlab.onenet.com/limengjun/PublicDoc/wikis/server-setup/)
+[php研发文档](http://gitlab.onenet.com/limengjun/PublicDoc/wikis/PHP-Yaf-IOT-how-to-use)
 
 ## 其他
 
