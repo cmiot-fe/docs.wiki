@@ -102,4 +102,4 @@ gitlab地址为：<http://gitlab.onenet.com>，需要先配置host:172.19.3.20 g
 
 恭喜完成所有入门事项，下面可以开始愉快的物联网之旅了。
 
-关于团队构成，开发文档等，请继续浏览[前端团队文档](http://gitlab.onenet.com//limengjun/PublicDoc/wikis/home)
+请继续浏览[前端团队文档](http://gitlab.onenet.com//limengjun/PublicDoc/wikis/home) 以便更好了解团队构成，开发文档等。
