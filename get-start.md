@@ -28,6 +28,12 @@ gitlab地址为：<http://gitlab.onenet.com>，需要先配置host:172.19.3.20 g
 
 请到<http://gitlab.onenet.com/limengjun/PublicDoc/wikis/contacts>里完善个人用户信息，包括姓名、电话等，记得更改头部的人数统计信息。
 
+## 研发规范（必读）
+
+[前端研发规范](https://iotofcmcc.github.io/docs/standards/#/standards/)
+
+[php研发文档](http://gitlab.onenet.com/limengjun/PublicDoc/wikis/server-setup/)
+
 ## 其他
 
 * 上班时间为08:30至17:00，午餐午休时间为12:00至13:30。双休、国定节假日。请照此严格执行
@@ -97,7 +103,3 @@ gitlab地址为：<http://gitlab.onenet.com>，需要先配置host:172.19.3.20 g
 恭喜完成所有入门事项，下面可以开始愉快的物联网之旅了。
 
 关于团队构成，开发文档等，请继续浏览[前端团队文档](http://gitlab.onenet.com//limengjun/PublicDoc/wikis/home)
-
-
-
-
