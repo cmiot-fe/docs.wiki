@@ -26,5 +26,5 @@ gitlab地址为：<http://gitlab.onenet.com>，需要先配置host:172.19.3.20 g
 
 ## 进入内网文档继续
 
-申请好gitlab账号并能成功进入gitlab后请继续访问(内部文档)[http://gitlab.onenet.com//limengjun/PublicDoc/wikis/home]
+申请好gitlab账号并能成功进入gitlab后请继续访问[内部文档](http://gitlab.onenet.com//limengjun/PublicDoc/wikis/home)
 
