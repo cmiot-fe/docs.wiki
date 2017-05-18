@@ -16,7 +16,7 @@
 
 ## 连接VPN
 
-在qq群群文件里下载“中移物联网新iNode客户端设置指导.doc”和“Inode(neibu).rar”，解压Inode(neibu).rar并安装，然后根据设置只到里的本地认证用户设置步骤进行设置即可。
+在qq群群文件里下载“中移物联网新iNode客户端设置指导.docx”和“Inode(neibu).rar”，解压Inode(neibu).rar并安装，然后根据"中移物联网新iNode客户端设置指导.docx"进行设置即可。
 
 ## 申请gitlab账号
 
